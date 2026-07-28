@@ -1,0 +1,13 @@
+{
+  "addons": [
+    {
+      "dependencies": {},
+      "id": "codemap",
+      "mod_version": "3",
+      "name": "codemap",
+      "path": ".",
+      "type": "plugin",
+      "version": "0.1"
+    }
+  ]
+}
