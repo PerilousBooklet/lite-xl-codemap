@@ -34,6 +34,7 @@ local CodeMapView = View:extend()
 
 -- TODO: lines should be anchored better
 -- TODO: fix small layout errors
+-- TODO: separate lists of vars/functions more clearly
 
 local function clamp(v, lo, hi)
   if v < lo then return lo end
